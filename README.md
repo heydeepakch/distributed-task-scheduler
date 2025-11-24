@@ -1,4 +1,4 @@
-# 🚀 Distributed Task Scheduler: A Production-Grade Asynchronous Job Processing System
+# Distributed Task Scheduler: A Production-Grade Asynchronous Job Processing System
 
 <div align="center">
 
@@ -15,23 +15,8 @@
 
 ---
 
-## 📋 Table of Contents
 
-- [The Problem & Solution](#-the-problem--solution)
-- [Features](#-features)
-- [System Architecture](#-system-architecture)
-- [Key Engineering Concepts Demonstrated](#-key-engineering-concepts-demonstrated)
-- [Technology Stack](#-technology-stack)
-- [Quick Start](#-quick-start)
-- [Project Structure](#-project-structure)
-- [How It Works](#-how-it-works)
-- [Monitoring & Observability](#-monitoring--observability)
-- [Production Considerations](#-production-considerations)
-- [What I Learned](#-what-i-learned-building-this)
-
----
-
-## 🎯 The Problem & Solution
+## The Problem & Solution
 
 ### **The Problem**
 Modern microservices frequently encounter operations that are:
@@ -55,7 +40,7 @@ This project implements a **distributed, asynchronous task queue** that:
 
 ---
 
-## ✨ Features
+## Features
 
 ### **Reliability & Fault Tolerance**
 - 🛡️ **At-Least-Once Delivery** using Redis atomic operations (`RPOPLPUSH`)
@@ -77,7 +62,7 @@ This project implements a **distributed, asynchronous task queue** that:
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ### **High-Level Component Diagram**
 
@@ -117,7 +102,7 @@ This project implements a **distributed, asynchronous task queue** that:
 
 ---
 
-## 🧠 Key Engineering Concepts Demonstrated
+## Key Engineering Concepts Demonstrated
 
 This project showcases production-level understanding across five critical domains:
 
@@ -237,7 +222,7 @@ ENTRYPOINT ["/consumer"]
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### **Prerequisites**
 - Docker & Docker Compose
@@ -359,7 +344,7 @@ distributed-task-scheduler/
 
 ---
 
-## 🔄 How It Works
+## How It Works
 
 ### **Phase 1: Task Submission (Producer)**
 
@@ -497,7 +482,7 @@ for range ticker.C {
 
 ---
 
-## 📊 Monitoring & Observability
+## Monitoring & Observability
 
 ### **Key Metrics Exposed**
 
@@ -536,7 +521,7 @@ rate(scheduler_task_processing_duration_seconds_count[1m])
 
 ---
 
-## 🏭 Production Considerations
+## Production Considerations
 
 ### **What's Implemented**
 - ✅ At-least-once delivery guarantee
@@ -560,7 +545,7 @@ rate(scheduler_task_processing_duration_seconds_count[1m])
 
 ---
 
-## 🎓 What I Learned Building This
+## What I Learned Building This
 
 ### **1. Concurrency is Hard, But Go Makes It Manageable**
 - **Before:** I thought channels were just "queues"
@@ -589,7 +574,7 @@ rate(scheduler_task_processing_duration_seconds_count[1m])
 
 ---
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - [ ] **Kubernetes Deployment Manifests** (Deployment, Service, HPA)
 - [ ] **Grafana Dashboard JSON** for one-click monitoring setup
@@ -628,7 +613,7 @@ MIT License - feel free to use this as a learning resource or starting point for
 
 ---
 
-## 👨‍💻 About
+## About
 
 Built by **Deepak Chaudhary** as a demonstration of production-grade backend engineering skills for software developer roles.
 
