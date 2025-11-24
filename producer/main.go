@@ -33,7 +33,7 @@ func main() {
 	}
 
 	// 2. Loop to simulate client task submissions
-	for i := 1; i <= 5; i++ {
+	for i := 1; i <= 10; i++ {
 		// A. Create the Task
 		taskId := uuid.New().String()
 		newTask := &proto.Task{
