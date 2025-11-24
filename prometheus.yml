@@ -1,0 +1,20 @@
+global:
+  # How often Prometheus will scrape (pull) data from targets
+  scrape_interval: 5s 
+
+scrape_configs:
+  # Configuration for scraping the Prometheus server itself
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090'] # Default port for Prometheus itself
+
+  # Configuration for scraping your Go Worker
+  - job_name: 'task-scheduler-worker'
+    # The metrics path is where your Go worker exposes data (/metrics)
+    metrics_path: '/metrics'
+    static_configs:
+      # Use the Docker service name if running in Docker Compose, 
+      # or 'localhost' if running the Go worker directly on your machine.
+      # Since we're suggesting you run your Go app outside of the Docker network for simplicity, 
+      # we'll use the host machine's address (localhost:9090).
+      - targets: ['host.docker.internal:9090']
