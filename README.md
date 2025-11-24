@@ -81,11 +81,12 @@ This project implements a **distributed, asynchronous task queue** that:
 
 ### **High-Level Component Diagram**
 
-```
+
+<div align="center">
 
 ![High-level Diagram](./assets/distributed-task-scheduler.png)
 
-```
+</div>
 
 ### **The Task Lifecycle Flow**
 
